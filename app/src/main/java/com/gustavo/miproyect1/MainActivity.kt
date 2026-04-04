@@ -36,7 +36,7 @@ class MainActivity : ComponentActivity() {
 fun Greeting(name: String, modifier: Modifier = Modifier) {
     Text(
         text = "Bienvenido al curso 2026, $name",
-        color = Color.Blue,
+        color = Color.Magenta,
         style = MaterialTheme.typography.headlineMedium,
         modifier = modifier
     )
